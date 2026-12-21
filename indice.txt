@@ -9,3 +9,4 @@ Nigiris Salmón | recetas/nigiris-salmon-Richard.txt | @Richard
 Hamburguesa | recetas/Hamburguesa-Marcos.txt | @Marcos
 Croquetas de jamón | recetas/croquetas-de-jamon-9alvaro9.txt | @9alvaro9
 Onigiri | recetas/onigiri-aalleexx-blip.txt | @aalleexx-blip
+All i pebre de anguila | recetas/all-i-pebre-paaax31.txt | @paaax31
