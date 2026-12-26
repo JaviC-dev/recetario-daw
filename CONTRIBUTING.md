@@ -20,6 +20,7 @@
 - Añade **una sola línea** al **final** de [`indice.txt`](indice.txt).
 - Formato: `Nombre de la receta | recetas/nombre-del-fichero.txt | @tu-usuario`
 - La ruta tiene que coincidir **exactamente** con el nombre de tu fichero.
+- Incluye la receta en la sección correspondiente y si no existe, créala!
 
 ## Si el profesor pide cambios
 
